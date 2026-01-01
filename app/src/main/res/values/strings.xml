@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tanaman</string>
+    <string name="cart_title">Keranjang</string>
+    <string name="cart_content_description">Buka Keranjang Belanja</string>
+</resources>

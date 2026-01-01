@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <!-- 1. Checkbox -->
+    <CheckBox
+        android:id="@+id/checkbox_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:buttonTint="#0C642B"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 2. Gambar Produk -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_cart_item_image"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="16dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/checkbox_item"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Small"
+        tools:src="@drawable/tanaman1" />
+
+    <!-- 3. Nama Produk -->
+    <TextView
+        android:id="@+id/tv_cart_item_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/btn_remove"
+        app:layout_constraintStart_toEndOf="@id/iv_cart_item_image"
+        app:layout_constraintTop_toTopOf="@id/iv_cart_item_image"
+        tools:text="Spider Plant" />
+
+    <!-- 4. Tipe Produk -->
+    <TextView
+        android:id="@+id/tv_cart_item_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#808080"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tv_cart_item_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_cart_item_name"
+        tools:text="| Indoor" />
+
+    <!-- 5. Harga Produk -->
+    <TextView
+        android:id="@+id/tv_cart_item_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#0C642B"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/tv_cart_item_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_cart_item_type"
+        tools:text="$250" />
+
+    <!-- 6. Kontrol Kuantitas (Tombol Tambah/Kurang) -->
+    <LinearLayout
+        android:id="@+id/quantity_controller"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="@id/tv_cart_item_name"
+        app:layout_constraintTop_toBottomOf="@+id/tv_cart_item_price">
+
+        <!-- Tombol Kurang -->
+        <ImageButton
+            android:id="@+id/btn_decrease_quantity"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/quantity_button_background"
+            android:contentDescription="Decrease quantity"
+            android:src="@drawable/ic_remove" />
+
+        <!-- Teks Jumlah -->
+        <TextView
+            android:id="@+id/tv_quantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="2" />
+
+        <!-- Tombol Tambah -->
+        <ImageButton
+            android:id="@+id/btn_increase_quantity"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/quantity_button_background"
+            android:contentDescription="Increase quantity"
+            android:src="@drawable/ic_add" />
+    </LinearLayout>
+
+    <!-- 7. Tombol Hapus -->
+    <TextView
+        android:id="@+id/btn_remove"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remove"
+        android:textColor="#808080"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/quantity_controller"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/quantity_controller" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

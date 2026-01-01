@@ -1,0 +1,7 @@
+<!-- Latar belakang untuk tombol yang sedang aktif (seperti tombol 'New' pada gambar) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#1A744F"/> <!-- Warna hijau seperti di gambar -->
+    <corners android:radius="8dp"/>
+</shape>
+    
